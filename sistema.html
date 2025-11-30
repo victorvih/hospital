@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de controle de atendimento</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    
+</body>
+</html>
+</head>
+
+<body>
+    
+   <div class="container">
+        <div class="header">
+            <div class="logo">🏥 Hospital</div>
+            <div class="subtitle">Sistema de Atendimento</div>
+        </div>
+        
+        <div class="current-ticket" id="currentTicket">000</div>
+        
+        <div class="buttons">
+            <button class="btn btn-next" onclick="proximoTicket()">
+                Próximo Ticket
+            </button>
+            <button class="btn btn-reset" onclick="reiniciarFila()">
+                Reiniciar Fila
+            </button>
+        </div>
+        
+        <div class="status" id="status"></div>
+        <div class="waiting-info">
+            <strong>Próximo:</strong> <span id="nextTicket">001</span>
+        </div>
+    </div>
+
+
+
+
+        <script src="interação.js"></script>
+    </body>
+
+    
+</html>
